@@ -6,11 +6,11 @@ import { content } from '../../site.config';
 import { ConversionCtas } from '../conversion-ctas';
 
 export const metadata: Metadata = {
-  title: 'Indonesian Green Coffee Beans Supplier | Bandung Arabica',
-  description: 'Source traceable Indonesian Arabica green coffee beans from Bandung, West Java. Natural, washed, and honey lots for importers, roasters, and distributors.',
+  title: 'Indonesian Green Coffee Supplier',
+  description: 'Source Bandung Arabica green coffee from Indonesia. Ask about natural, washed, and honey lots, buyer samples, and FOB shipping from Tanjung Priok.',
   alternates: { canonical: '/green-coffee' },
   openGraph: {
-    title: 'Indonesian Green Coffee Beans Supplier | Palapa Coffee',
+    title: 'Indonesian Green Coffee Supplier | Palapa Coffee',
     description: 'Natural, washed, and honey process Arabica from Bandung, West Java, prepared for international coffee buyers.',
     url: '/green-coffee',
     images: ['/images/bandung-green-coffee-beans.jpeg'],
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const buyerFaq = [
   {
     question: 'Does Palapa Coffee export green coffee beans from Indonesia?',
-    answer: 'Yes. Palapa Coffee is based in Bandung, West Java, and works with international importers, roasters, distributors, and coffee businesses seeking Indonesian green coffee. Shipment scope and responsibilities are confirmed for each destination and order.',
+    answer: 'Yes. Palapa Coffee is based in Bekasi, West Java, and sources Arabica from the Bandung Highlands. We work with international importers, roasters, and distributors and confirm shipping arrangements for each order.',
   },
   {
     question: 'Which Indonesian green coffee origins do you currently offer?',
@@ -90,6 +90,7 @@ export default function GreenCoffeePage() {
       <div className="eyebrow"><span/> Indonesian green coffee exporter</div>
       <h1>Indonesian green coffee beans,<br/><em>from Java to the world.</em></h1>
       <p>We source and prepare traceable Arabica green coffee from the volcanic highlands of Bandung, West Java. Availability, variety, harvest details, cupping results, physical analysis, and pricing are confirmed for each current lot.</p>
+      <p>We offer FOB Tanjung Priok, Jakarta. Coffee samples are free, with courier and logistics costs paid by the buyer.</p>
       <a className="text-link" href={content.links.whatsapp} target="_blank" rel="noreferrer">Request the current offer list <ArrowUpRight size={17}/></a>
     </section>
 
