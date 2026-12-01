@@ -1,7 +1,13 @@
-export type InsightSection = { heading: string; paragraphs: string[]; bullets?: string[] };
+export type InsightSection = {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+  sources?: { label: string; href: string }[];
+};
 
 export type InsightPost = {
   slug: string;
+  author?: string;
   title: string;
   description: string;
   category: string;
@@ -15,6 +21,62 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: 'el-nino-2026-indonesian-coffee-production',
+    author: 'Palapa Coffee',
+    title: 'El Niño in 2026: What It Means for Indonesian Coffee Production',
+    description: 'How the 2026 El Niño could affect coffee flowering, harvest timing, and green coffee availability in Indonesia, with a focus on Bandung Arabica.',
+    category: 'Coffee origin',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    readTime: '3 min read',
+    image: '/images/cultivated.jpeg',
+    imageAlt: 'Coffee plants growing in the Bandung Highlands',
+    intro: 'For coffee growers, the timing of rain matters as much as the amount. A shower after a dry spell can help coffee flowers open. If the soil dries out again while cherries are developing, the same trees can come under stress. That timing is what makes the 2026 El Niño worth watching for growers and buyers of Indonesian green coffee.',
+    sections: [
+      {
+        heading: 'What Indonesia’s climate agency observed',
+        paragraphs: [
+          'In its November 2026 climate bulletin, Indonesia’s Meteorology, Climatology and Geophysics Agency (BMKG) reported that sea surface temperatures in the central equatorial Pacific’s Niño 3.4 region were 3.09°C above average in October. BMKG classified this as a very strong El Niño. Its seasonal outlook also projected a later start to the rainy season across much of Indonesia, with many areas expected to enter it in November or December.',
+          'Conditions still vary from farm to farm. Elevation, shade, soil moisture and access to water all influence how coffee trees experience a dry spell. For a buyer sourcing from West Java, the national outlook is a reason to ask about local rainfall and flowering before committing to a delivery window.',
+        ],
+        sources: [
+          { label: 'BMKG November climate bulletin', href: 'https://www.bmkg.go.id/iklim/buletin-iklim/buletin-informasi-iklim-november-2026' },
+          { label: 'BMKG rainy-season outlook', href: 'https://www.bmkg.go.id/iklim/prediksi-musim-hujan-2026-2027-di-indonesia' },
+        ],
+      },
+      {
+        heading: 'How a longer dry spell can affect coffee',
+        paragraphs: [
+          'Flowering and harvest timing. Research on Arabica shows that rewetting after a dry period can trigger mature flower buds to open. When rain returns in separate bursts, flowering can occur in several rounds. Cherries from those rounds can ripen at different times, which may mean more picking passes and a longer harvest window.',
+          'Cherry development and yield. Prolonged water stress during fruit development can put yield at risk. In a field experiment in northwest Vietnam, five Arabica genotypes responded differently when researchers reduced the amount of rain reaching the soil. That variation helps explain why the same seasonal forecast can have different implications for two farms, even within one growing region.',
+          'Drying and lot readiness. Processors need enough suitable drying days after picking. If rain returns while coffee is on the drying beds, an otherwise promising lot can take longer to finish. For buyers, it helps to ask for two separate estimates: when cherries are likely to be picked and when the green coffee is expected to be ready for sampling or shipment.',
+        ],
+        sources: [
+          { label: 'Coffee flowering experiment', href: 'https://doi.org/10.1093/treephys/10.2.127' },
+          { label: 'Field study on flowering and cherry ripening', href: 'https://www.sciencedirect.com/science/article/abs/pii/S1474706509000655' },
+          { label: 'Arabica field experiment under reduced rainfall', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11500665/' },
+        ],
+      },
+      {
+        heading: 'What this could mean for Bandung Arabica',
+        paragraphs: [
+          'At Palapa Coffee, we use April as a planning reference for the main harvest in our Bandung-area sourcing, including Pangalengan and Ciwidey. For the 2027 crop, we would look at when flowering took place, whether follow-up rains supported cherry development, and how evenly the cherries are ripening. Those observations can help refine the calendar as the harvest approaches. A national climate bulletin alone cannot tell us how many tonnes either area will produce.',
+          'If you’re planning a West Java purchase, ask your supplier four questions:',
+        ],
+        bullets: [
+          'When did the main flowering occur, and did most trees flower together?',
+          'What picking and shipment windows are realistic for this lot?',
+          'How much green coffee is available to commit after drying and grading?',
+          'When can you receive a representative sample and the lot’s moisture and quality results?',
+        ],
+        sources: [
+          { label: 'Bandung Arabica harvest guide', href: '/insights/bandung-arabica-harvest-calendar' },
+          { label: 'How to evaluate a green coffee sample', href: '/insights/evaluate-indonesian-green-coffee-sample' },
+        ],
+      },
+    ],
+  },
   {
     slug: 'import-green-coffee-from-indonesia',
     title: 'How to Import Green Coffee Beans from Indonesia',
