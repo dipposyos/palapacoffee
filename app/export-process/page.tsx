@@ -5,10 +5,10 @@ import { content } from '../../site.config';
 import { ConversionCtas } from '../conversion-ctas';
 
 export const metadata: Metadata = {
-  title: 'Coffee Export from Indonesia | Process & FOB Documents',
+  title: 'Indonesia Coffee Exporter – FOB Tanjung Priok',
   description: 'How Palapa Coffee coordinates green coffee export from Indonesia: samples, lot confirmation, FOB Tanjung Priok, preparation, documents, and shipment planning.',
   alternates: { canonical: '/export-process' },
-  openGraph: { title: 'Green Coffee Export Process | Palapa Coffee', description: 'From buyer brief and samples to lot preparation and shipment coordination.', url: '/export-process', images: ['/images/bandung-coffee-drying-process.jpeg'] },
+  openGraph: { title: 'Indonesia Coffee Exporter – FOB Tanjung Priok | Palapa Coffee', description: 'From buyer brief and samples to lot preparation and shipment coordination.', url: '/export-process', images: ['/images/bandung-coffee-drying-process.jpeg'] },
 };
 
 const steps = [
@@ -36,9 +36,9 @@ export default function ExportProcessPage() {
     <InnerHeader />
     <section className="inner-hero compact">
       <div className="eyebrow"><span/> Coffee export from Indonesia</div>
-      <h1>Exporting green coffee<br/><em>from Indonesia.</em></h1>
+      <h1>Indonesian coffee exporter<br/><em>shipping FOB Tanjung Priok.</em></h1>
       <p>A clear, buyer-led process for sourcing and exporting green coffee beans from Bandung, West Java. Exact documents, costs, timing, and responsibilities are confirmed for each destination and shipment.</p>
-      <a className="text-link" href={content.links.whatsapp} target="_blank" rel="noreferrer">Discuss your requirements <ArrowUpRight size={17}/></a>
+      <a className="text-link" href="/request-quote">Ask for an FOB quote <ArrowUpRight size={17}/></a>
     </section>
     <section className="exporter-overview" aria-labelledby="export-guide-title"><div><div className="eyebrow"><span/> For international buyers</div><h2 id="export-guide-title">What buyers should confirm before shipment.</h2></div><div><p>A workable coffee export plan starts with the buyer’s destination, expected volume, quality target, timeline, packaging, and preferred trade terms. These details affect the lot match, sampling route, preparation, documents, logistics, and final commercial offer.</p><p>Palapa Coffee confirms the current coffee and shipment requirements in writing before preparation begins. Buyers can review our <a href="/green-coffee">Indonesian green coffee range</a> and request current lot information before discussing shipment.</p></div></section>
     <section className="process-steps" aria-label="Export process steps">{steps.map(([title, description], index) => <article key={title}><span>0{index + 1}</span><h2>{title}</h2><p>{description}</p></article>)}</section>

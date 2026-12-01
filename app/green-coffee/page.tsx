@@ -88,7 +88,7 @@ export default function GreenCoffeePage() {
     <InnerHeader />
     <section className="inner-hero">
       <div className="eyebrow"><span/> Indonesian green coffee exporter</div>
-      <h1>Indonesian green coffee beans,<br/><em>from Java to the world.</em></h1>
+      <h1>Indonesian green coffee supplier<br/><em>for importers and roasters.</em></h1>
       <p>We source and prepare traceable Arabica green coffee from the volcanic highlands of Bandung, West Java. Availability, variety, harvest details, cupping results, physical analysis, and pricing are confirmed for each current lot.</p>
       <p>We offer FOB Tanjung Priok, Jakarta. Coffee samples are free, with courier and logistics costs paid by the buyer.</p>
       <a className="text-link" href={content.links.whatsapp} target="_blank" rel="noreferrer">Request the current offer list <ArrowUpRight size={17}/></a>
