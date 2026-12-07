@@ -8,6 +8,7 @@ export type InsightSection = {
 export type InsightPost = {
   slug: string;
   author?: string;
+  language?: 'id';
   title: string;
   description: string;
   category: string;
@@ -21,6 +22,55 @@ export type InsightPost = {
 };
 
 export const insightPosts: InsightPost[] = [
+  {
+    slug: 'keunggulan-kopi-arabika-java-preanger',
+    author: 'Palapa Coffee',
+    language: 'id',
+    title: 'Keunggulan Kopi Arabika Java Preanger, Kopi Khas Dataran Tinggi Jawa Barat',
+    description: 'Kenali asal, karakter rasa, dan cara memilih lot kopi Arabika Java Preanger dari Jawa Barat untuk roastery dan importir.',
+    category: 'Asal kopi',
+    published: '2026-12-07',
+    updated: '2026-12-07',
+    readTime: '3 menit baca',
+    image: '/images/cultivated.jpeg',
+    imageAlt: 'Tanaman kopi di dataran tinggi Bandung, Jawa Barat',
+    intro: 'Kopi Arabika Java Preanger punya daya tarik yang mudah dipahami saat dicicipi. Rasa manis alaminya memberi dasar pada seduhan, sementara keasamannya membuat rasa terasa hidup. Bagi roastery dan importir, daya tarik lainnya ada pada asal kopinya. Nama Java Preanger merujuk pada wilayah Priangan di Jawa Barat, sehingga pembeli punya titik awal untuk menelusuri kopi yang mereka cicipi.',
+    sections: [
+      {
+        heading: 'Asal yang bisa ditelusuri',
+        paragraphs: [
+          'Direktorat Jenderal Kekayaan Intelektual (DJKI) mencatat Kopi Arabika Java Preanger sebagai produk Indikasi Geografis terdaftar dari Jawa Barat. Pangalengan adalah salah satu kawasan yang didokumentasikan DJKI dalam kunjungannya ke kebun kopi masyarakat di wilayah tersebut.',
+          'Bagi pembeli, asal yang jelas memudahkan percakapan dengan pemasok. Anda bisa menanyakan kebun atau kelompok tani, waktu panen, dan siapa yang mengolah kopi. Jika kopi akan dijual dengan label Indikasi Geografis Java Preanger, mintalah bukti yang berlaku untuk lot yang ditawarkan.',
+        ],
+        sources: [
+          { label: 'Daftar Indikasi Geografis DJKI', href: 'https://www.dgip.go.id/menu-utama/indikasi-geografis/listing?category=ip_clinic&keyword=kopi' },
+          { label: 'Liputan DJKI dari Pangalengan', href: 'https://dgip.go.id/artikel/detail-artikel-berita/kopi-arabika-java-preanger-tak-pernah-lama-di-gudang-tak-pernah-sepi-peminat?kategori=Berita+Resmi+Paten' },
+        ],
+      },
+      {
+        heading: 'Rasa manis, bersih, dan seimbang',
+        paragraphs: [
+          'Katalog DJKI menyoroti kemanisan, kebersihan rasa, keasaman, dan keseimbangan sebagai bagian dari karakter Java Preanger. Dalam praktiknya, keseimbangan berarti keasaman, kemanisan, dan tekstur seduhan terasa saling melengkapi. Profil seperti ini layak dicoba oleh roastery yang mencari kopi asal tunggal dengan rasa yang mudah dikenali.',
+          'Karakter itu bisa berbeda dari satu lot ke lot lain. Saat membandingkan Arabika Bandung dengan proses washed, natural, dan honey, misalnya, gunakan profil sangrai sampel dan metode seduh yang sama agar perbedaannya lebih mudah dinilai. Washed menarik untuk dicoba jika Anda mencari kejernihan rasa. Pada natural, perhatikan apakah nuansa buahnya sesuai dengan yang Anda cari. Pada honey, cermati bagaimana kemanisan dan teksturnya berpadu.',
+        ],
+        sources: [
+          { label: 'Katalog Indikasi Geografis DJKI', href: 'https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026#page=83' },
+          { label: 'Pilihan proses Arabika Bandung', href: '/green-coffee' },
+        ],
+      },
+      {
+        heading: 'Apa yang perlu diperiksa sebelum membeli?',
+        paragraphs: [
+          'Jika Anda membeli dalam bentuk biji kopi hijau, mintalah sampel yang mewakili lot yang akan dikirim. Saat cupping, perhatikan apakah rasa tetap bersih dan seimbang ketika seduhan mulai dingin. Cicipi lebih dari satu mangkuk untuk menilai konsistensi, lalu cocokkan kode sampel dengan kode lot pada penawaran. Tanyakan juga kadar air, hasil pemeriksaan cacat biji, volume yang tersedia, dan perkiraan waktu pengiriman.',
+          'Palapa Coffee berfokus pada Arabika dari kawasan Bandung, termasuk Pangalengan dan Ciwidey. Jika Anda sedang mencari kopi Jawa Barat untuk menu single origin atau pasokan roastery, beri tahu kami profil rasa, proses, dan volume yang Anda butuhkan. Kami dapat membantu mencocokkan kebutuhan Anda dengan lot yang tersedia.',
+        ],
+        sources: [
+          { label: 'Panduan evaluasi sampel kopi hijau', href: '/insights/evaluate-indonesian-green-coffee-sample' },
+          { label: 'Tanyakan lot dan sampel', href: '/request-quote' },
+        ],
+      },
+    ],
+  },
   {
     slug: 'el-nino-2026-indonesian-coffee-production',
     author: 'Palapa Coffee',
