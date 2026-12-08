@@ -31,7 +31,11 @@ export default function SiteHome({ initialLocale = 'en' }: { initialLocale?: Loc
 
     <section id="top" className="hero" style={heroStyle}>
       <div className="eyebrow light"><span/> {t.heroEyebrow}</div><h1>{t.heroTitle}</h1><p>{t.heroDescription}</p>
-      <div className="hero-actions"><a href="#origin">{t.discover} <ArrowDownRight size={17}/></a><span>{t.coordinates}</span></div>
+      <div className="hero-actions hero-buyer-links">
+        <a href="/green-coffee">{initialLocale === 'id' ? 'Lihat pilihan kopi' : initialLocale === 'ru' ? 'Выбрать зелёный кофе' : 'Explore green coffee'}</a>
+        <a href="/request-quote?intent=sample">{initialLocale === 'id' ? 'Minta sampel' : initialLocale === 'ru' ? 'Запросить образец' : 'Request a sample'}</a>
+        <a href="#origin">{t.discover} <ArrowDownRight size={17} aria-hidden="true"/></a>
+      </div>
     </section>
 
     <section id="origin" className="section origin">

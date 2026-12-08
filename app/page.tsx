@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import SiteHome from './site-home';
 
 export const metadata: Metadata = {
-  title: 'Indonesian Coffee Exporter from West Java',
-  description: 'Palapa Coffee is an Indonesian coffee exporter connecting Bandung and West Java Arabica green coffee with international importers, roasters, and distributors.',
+  title: 'Bandung Arabica Green Coffee Exporter',
+  description: 'Source Bandung Arabica green coffee from West Java. Explore washed, natural and honey lots, request a sample, or ask for an FOB Tanjung Priok quote.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Indonesian Coffee Exporter from West Java | Palapa Coffee',
-    description: 'Export-ready Arabica green coffee from Bandung, Indonesia for international coffee buyers.',
+    title: 'Bandung Arabica Green Coffee Exporter | Palapa Coffee',
+    description: 'Explore Bandung Arabica green coffee, request a sample, or ask for an FOB Tanjung Priok quote.',
     url: '/',
     images: ['/images/bandung-highlands-drying.jpeg'],
   },
